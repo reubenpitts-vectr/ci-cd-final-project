@@ -52,7 +52,7 @@ spec:
     - name: nosetests
       image: python:3.9-slim
       workingDir: $(workspaces.source.path)
-      run: |
+      script: |
         #!/bin/bash
         set -e
         python -m pip install --upgrade pip wheel
